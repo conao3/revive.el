@@ -1,6 +1,6 @@
-<p align="center"><img src="docs/assets/banner.png" alt="revive.el: Save and restore your Emacs session, including exact window layouts" width="880"></p>
+<p align="center"><img src="docs/assets/banner.png" alt="revive.el: Backup copy of revive.el, which saves and restores Emacs sessions and window layouts" width="880"></p>
 
-<p align="center"><strong>Save and restore your Emacs session, including exact window layouts</strong></p>
+<p align="center"><strong>Backup copy of revive.el, which saves and restores Emacs sessions and window layouts</strong></p>
 
 <p align="center"><a href="https://elispore.conao3.com/?q=repo:conao3/revive.el"><img src="https://img.shields.io/static/v1?label=elispore&amp;message=revive.el&amp;color=c96442" alt="Elispore"></a> <a href="https://github.com/conao3/revive.el/stargazers"><img src="https://img.shields.io/github/stars/conao3/revive.el?style=flat" alt="GitHub stars"></a></p>
 
