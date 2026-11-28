@@ -1,4 +1,12 @@
-# revive.el
+<p align="center"><img src="docs/assets/banner.png" alt="revive.el: Save and restore your Emacs session, including exact window layouts" width="880"></p>
+
+<p align="center"><strong>Save and restore your Emacs session, including exact window layouts</strong></p>
+
+<p align="center"><a href="https://elispore.conao3.com/?q=repo:conao3/revive.el"><img src="https://img.shields.io/static/v1?label=elispore&amp;message=revive.el&amp;color=c96442" alt="Elispore"></a> <a href="https://github.com/conao3/revive.el/stargazers"><img src="https://img.shields.io/github/stars/conao3/revive.el?style=flat" alt="GitHub stars"></a></p>
+
+<p align="center"><a href="#installation">Installation</a> | <a href="#usage">Usage</a> | <a href="#configuration">Configuration</a> | <a href="#license">License</a></p>
+
+<h1>revive.el</h1>
 
 Save and restore your Emacs session state, including window configurations that other session managers cannot preserve.
 
